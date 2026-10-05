@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio | David Simionov</title>
+  <meta name="description" content="Portfolio of David Simionov, Software Engineering student at FINKI Skopje, focused on front-end web development.">
+  <meta name="theme-color" content="#070b08">
+
+  <!-- Open Graph (споделување) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="David Simionov | Portfolio">
+  <meta property="og:description" content="Software Engineering student at FINKI. Web development, JavaScript and real-world projects.">
+  <meta property="og:image" content="https://david-simionov.github.io/images/og-image.jpg">
+  <meta property="og:url" content="https://david-simionov.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="loader">
+  <div class="loader-content">
+    <span class="loader-text">LOADING...</span>
+    <div class="spinner"></div>
+  </div>
+</div>
+
+
+<!-- Background blobs -->
+<div class="blob blob-1" aria-hidden="true"></div>
+<div class="blob blob-2" aria-hidden="true"></div>
+
+<!-- Header -->
+<header class="header">
+  <nav class="nav">
+    <a class="logo" href="#home">
+      <span class="logo-dot"></span>
+      <span>David Simionov</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="btn btn-small" id="contact_color">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Hero -->
+<main id="home" class="container">
+  <section class="hero">
+    <div class="hero-left">
+      <p class="pill">✨ Software Engineering Student</p>
+      <h1 class="hero-title">
+        Hi, I'm <span class="grad">David Simionov</span>
+      </h1>
+      <p class="hero-sub">
+        Software Engineering student at the Faculty of Computer Science and Engineering (FINKI) in Skopje,
+        with a strong interest in web development and building real-world applications.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        <a class="btn btn-ghost" href="files/David-Simionov-CV.pdf" download>Download CV</a>
+      </div>
+
+      <div class="hero-social">
+        <a class="chip" href="https://www.linkedin.com/in/david-simionov-6a1b7a39a/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="chip" href="https://www.instagram.com/simionovd_5/" target="_blank" rel="noreferrer">Instagram</a>
+        <a class="chip" href="https://github.com/david-simionov" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="portrait-card">
+        <img src="images/1712739284791.jpg" alt="Portrait photo" class="portrait"/>
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="mini-badges">
+          <span class="mini">💻 Web Development</span>
+          <span class="mini">⚡ Problem Solver</span>
+          <span class="mini">🎯 Goal-driven</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="section-head">
+      <h2>About Me</h2>
+      <p>
+        Motivated Software Engineering student with a passion for front-end development
+        and building clean, user-friendly web applications.
+      </p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>What I Like to Work On</h3>
+        <p>
+          I am mostly interested in web development, especially front-end technologies,
+          where logic and design come together to create great user experiences.
+        </p>
+        <ul class="bullets">
+          <li>HTML, CSS, JavaScript</li>
+          <li>Dynamic and interactive user interfaces</li>
+          <li>Practical real-world projects</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Quick Facts</h3>
+        <div class="facts">
+          <div class="fact"><span>Location</span><strong>Kochani / Skopje, North Macedonia</strong></div>
+          <div class="fact"><span>Education</span><strong>FINKI – Software Engineering</strong></div>
+          <div class="fact"><span>Interests</span><strong>Web Dev, JavaScript, UI/UX</strong></div>
+          <div class="fact"><span>Email</span><strong>davidsimionov05@gmail.com</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="section-head">
+      <h2>Skills</h2>
+      <p>Technologies and tools I currently work with.</p>
+    </div>
+
+    <div class="skills">
+      <div class="skill card">
+        <h3>Front-End</h3>
+        <p class="muted">HTML, CSS, JavaScript</p>
+        <div class="tags">
+          <span class="tag">Responsive</span>
+          <span class="tag">UI</span>
+          <span class="tag">UX</span>
+        </div>
+      </div>
+
+      <div class="skill card">
+        <h3>Programming</h3>
+        <p class="muted">C++, Java, Python</p>
+        <div class="tags">
+          <span class="tag">Algorithms</span>
+          <span class="tag">Data Structures</span>
+          <span class="tag">Logic</span>
+        </div>
+      </div>
+
+      <div class="skill card">
+        <h3>Tools</h3>
+        <p class="muted">Git, GitHub</p>
+        <div class="tags">
+          <span class="tag">Version Control</span>
+          <span class="tag">Debugging</span>
+          <span class="tag">Workflow</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="section-head">
+      <h2>Projects</h2>
+      <p>Some of the projects I have worked on.</p>
+    </div>
+
+    <div class="projects">
+      <article class="project card">
+        <div class="project-top">
+          <h3>ElectroZone e-Shop</h3>
+          <span class="badge">2025</span>
+        </div>
+        <div class="images">
+          <img src="images/GAFJ2645.PNG" alt="ElectroZone e-Shop preview">
+        </div>
+        <p class="muted">
+          E-commerce web application simulating a real online electronics store
+          with dynamic product interaction.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a class="link" href="https://david-simionov.github.io/ElectroZone/" target="_blank" rel="noreferrer">Live</a>
+          <a class="link" href="https://github.com/david-simionov/ElectroZone" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </article>
+
+      <article class="project card">
+        <div class="project-top">
+          <h3>Where Did My Money Go ?</h3>
+          <span class="badge">2026</span>
+        </div>
+        <div class="images">
+          <img src="images/apple-touch-icon.png" alt="Where Did My Money Go preview">
+        </div>
+        <p class="muted">
+          Personal finance web application for tracking expenses, managing budgets, and understanding where your money goes.
+        </p>
+        <div class="tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">LocalStorage</span>
+        </div>
+        <div class="project-links">
+          <a class="link" href="https://david-simionov.github.io/where-did-my-money-go/" target="_blank" rel="noreferrer">Live</a>
+          <a class="link" href="https://github.com/david-simionov/where-did-my-money-go" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="section-head">
+      <h2>Contact</h2>
+      <p>If you'd like to collaborate or just say hello, feel free to reach out.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Get in Touch</h3>
+        <p class="muted">Email: <strong>davidsimionov05@gmail.com</strong></p>
+        <p class="muted">Instagram: <strong>@simionovd_5</strong></p>
+        <div class="hero-cta">
+          <a class="btn" href="mailto:davidsimionov05@gmail.com">Send Email</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/simionovd_5/" target="_blank">Instagram</a>
+        </div>
+      </div>
+
+      <form class="card form" id="contactForm">
+        <h3>Quick Message</h3>
+
+        <label>
+          Name
+          <input type="text" name="from_name" required />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p class="tiny muted" id="formMsg"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> David Simionov. All rights reserved.</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
